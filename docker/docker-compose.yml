@@ -1,0 +1,17 @@
+services:
+  mcp-db:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8765:8765"
+    volumes:
+      - ../config:/app/config:ro
+      - ../data:/app/data
+    environment:
+      MCP_DB_API_KEY: ${MCP_DB_API_KEY:-}
+      GBD_USER: ${GBD_USER:-}
+      GBD_PASSWORD: ${GBD_PASSWORD:-}
+      ERP_USER: ${ERP_USER:-}
+      ERP_PASSWORD: ${ERP_PASSWORD:-}
+    restart: unless-stopped

@@ -1,0 +1,1 @@
+python -m mcp_db serve

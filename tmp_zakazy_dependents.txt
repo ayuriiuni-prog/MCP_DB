@@ -1,0 +1,124 @@
+  1. GBD_SQL.dbo.USP_ChangePrice
+  2. GBD_SQL.dbo.USP_ChangePrice_v2
+  3. GBD_SQL.dbo.USP_GETЗаказы
+  4. GBD_SQL.dbo.USP_GETЗаказыПоставщикаСводка
+  5. GBD_SQL.dbo.USP_GetOrders1c
+  6. GBD_SQL.dbo.USP_Otkazy_multiple
+  7. GBD_SQL.dbo.USP_Otkazy_orderdrop
+  8. GBD_SQL.dbo.USP_ViewUpdateOrders
+  9. GBD_SQL.dbo.USP_archive_movetoarchive
+ 10. GBD_SQL.dbo.USP_createTMPПоставщикиВЗаказахКВыводу
+ 11. GBD_SQL.dbo.USP_create_labels_codes
+ 12. GBD_SQL.dbo.USP_create_statistic_on_clients_per_day
+ 13. GBD_SQL.dbo.USP_create_statistic_on_clients_per_months
+ 14. GBD_SQL.dbo.USP_create_statistic_on_suppliers
+ 15. GBD_SQL.dbo.USP_createtmpЗаказыДляВыводаПоставщику2
+ 16. GBD_SQL.dbo.USP_createtmpЗаказыДляВыводаПоставщику_по_Номеру
+ 17. GBD_SQL.dbo.USP_createПоставщикСЗаказамиПоID
+ 18. GBD_SQL.dbo.USP_createПоставщикиСЗаказами3
+ 19. GBD_SQL.dbo.USP_createПоставщикиСЗаказами4
+ 20. GBD_SQL.dbo.USP_nalichie_proverka
+ 21. GBD_SQL.dbo.USP_Заполнение_tmpДеталиВДокументахВупаковкеДля1С
+ 22. GBD_SQL.dbo.USP_ОбработкаДанныхСоСклада
+ 23. GBD_SQL.dbo.USP_Отказы_inc_RepeatCount
+ 24. GBD_SQL.dbo.USP_ПодтверждениеВыводаЗаказа
+ 25. GBD_SQL.dbo.USP_ПодтверждениеВыводаЗаказа2
+ 26. GBD_SQL.dbo.USP_ФормироватьОтчет_ОжидаемыйПриход
+ 27. GBD_SQL.dbo.USP_ФормироватьОтчетПоКлиентам
+ 28. GBD_SQL.dbo.USP_ФормироватьОтчетПоКлиентам_20200407
+ 29. GBD_SQL.dbo.USP_ФормироватьОтчетСФ
+ 30. GBD_SQL.dbo.USP_ФормироватьОтчетСФ_v2
+ 31. GBD_SQL.dbo.USP_ФормироватьОтчетСФ_xls
+ 32. GBD_SQL.dbo.USP_ФормироватьПришедшиеПоПоставщику
+ 33. GBD_SQL.dbo.USP_ФормироватьСуммуОтгруженныхПоПоставщику
+ 34. GBD_SQL.dbo.USP_ФормироватьСуммуПришедшихПоПоставщикам
+ 35. GBD_SQL.dbo.USP_ФормироватьСуммуПришедшихПоПоставщикам_20160516
+ 36. GBD_SQL.dbo.fn_get_detailinfo
+ 37. GBD_SQL.dbo.fn_get_pricelist_stat
+ 38. GBD_SQL.dbo.fn_get_pricelist_stat_hours
+ 39. GBD_SQL.dbo.fn_get_turnover_stat_all
+ 40. GBD_SQL.dbo.fn_get_turnover_stat_client
+ 41. GBD_SQL.dbo.sp_generate_clients_report_for_user
+ 42. GBD_SQL.dbo.sp_generate_clients_report_for_user_V2
+ 43. GBD_SQL.dbo.sp_generate_clients_report_for_user_v3
+ 44. GBD_SQL.dbo.sp_generate_clients_with_not_minimal_summa
+ 45. GBD_SQL.dbo.sp_generate_report_best_details
+ 46. GBD_SQL.dbo.sp_generate_suppliers_brands_report_for_user
+ 47. GBD_SQL.dbo.sp_generate_suppliers_report_for_user
+ 48. GBD_SQL.dbo.sp_generate_suppliers_report_otkazy
+ 49. GBD_SQL.dbo.statistics_im
+ 50. GBD_SQL.dbo.tr_Заказы_ins_upd_del
+ 51. GBD_SQL.dbo.tr_Заказы_log_del
+ 52. GBD_SQL.dbo.tr_Заказы_log_ins
+ 53. GBD_SQL.dbo.tr_Заказы_log_upd
+ 54. GBD_SQL.dbo.tr_Заказы_необработанные
+ 55. GBD_SQL.dbo.ufn_CheckReply
+ 56. GBD_SQL.dbo.ufn_CheckReplyQuatity
+ 57. GBD_SQL.dbo.ufn_GetBadBalanceClientOrders
+ 58. GBD_SQL.dbo.ufn_GetDetailListForActs
+ 59. GBD_SQL.dbo.ufn_OrdersWithoutInvoices
+ 60. GBD_SQL.dbo.usp_ChangeNGlav
+ 61. GBD_SQL.dbo.usp_CheckReply
+ 62. GBD_SQL.dbo.usp_ExcelToRecordSet2
+ 63. GBD_SQL.dbo.usp_ExcelToRecordSet3
+ 64. GBD_SQL.dbo.usp_ExcelToRecordSetMulti_DLL
+ 65. GBD_SQL.dbo.usp_ExcelToRecordSetMulti_DLL2
+ 66. GBD_SQL.dbo.usp_OrdersWithoutInvoices
+ 67. GBD_SQL.dbo.usp_ProcessOtkazQueue
+ 68. GBD_SQL.dbo.usp_ProcessOtkazQueue_t
+ 69. GBD_SQL.dbo.usp_SendOtkazyToMail
+ 70. GBD_SQL.dbo.usp_Test4Remote
+ 71. GBD_SQL.dbo.usp_UpdateBadBalanceПримечаниеКлиенту
+ 72. GBD_SQL.dbo.usp_createnakl_stepX
+ 73. GBD_SQL.dbo.usp_createnakl_suppliers
+ 74. GBD_SQL.dbo.usp_make_stat_for_STOCK
+ 75. GBD_SQL.dbo.usp_ordersfrom
+ 76. GBD_SQL.dbo.usp_refresh_expensive_parts
+ 77. GBD_SQL.dbo.usp_refresh_expensive_parts_0
+ 78. GBD_SQL.dbo.usp_refresh_expensive_parts_N
+ 79. GBD_SQL.dbo.usp_refresh_not_shipped_parts
+ 80. GBD_SQL.dbo.usp_votkaz
+ 81. GBD_SQL.dbo.usp_votkaz_v2
+ 82. GBD_SQL.dbo.usp_votkaz_v3
+ 83. GBD_SQL.dbo.usp_vozvrat_ins
+ 84. GBD_SQL.dbo.usp_vzakaz
+ 85. GBD_SQL.dbo.usp_zakaz_upd
+ 86. GBD_SQL.dbo.usp_Внесение со склада в ДеталиДляДокументовV2
+ 87. GBD_SQL.dbo.usp_Внесение со склада в ДеталиДляДокументовV2_2
+ 88. GBD_SQL.dbo.usp_Внесение со склада в ДеталиДляДокументовV2_2_old
+ 89. GBD_SQL.dbo.usp_Внесение со склада в ДеталиДляДокументовV2_old
+ 90. GBD_SQL.dbo.usp_Внесение со склада в ДеталиДляДокументовV3
+ 91. GBD_SQL.dbo.usp_Внесение со склада в ДеталиДляДокументовV3_2
+ 92. GBD_SQL.dbo.usp_Внесение_со_склада1
+ 93. GBD_SQL.dbo.usp_Внесение_со_склада2
+ 94. GBD_SQL.dbo.usp_ВнесениеСчетаИзОтветаПоставщикаV2
+ 95. GBD_SQL.dbo.usp_ВнесениеСчетаИзОтветаПоставщикаV3
+ 96. GBD_SQL.dbo.usp_ВнесениеСчетаИзОтветаПоставщикаV4
+ 97. GBD_SQL.dbo.usp_ВнесениеСчетаИзОтветаПоставщикаV5
+ 98. GBD_SQL.dbo.usp_ДобавитьЗаказыИОтказыИзGBD_V2
+ 99. GBD_SQL.dbo.usp_ЗаказыНепришедшиеПослеОтвета
+100. GBD_SQL.dbo.usp_ЗаказыНепришедшиеПослеОтвета_V2
+101. GBD_SQL.dbo.usp_ЗаполнениеNakladnMail
+102. GBD_SQL.dbo.usp_ЗаполнениеNakladnMail_changeprice
+103. GBD_SQL.dbo.usp_ЗаполнениеNakladnMail_old
+104. GBD_SQL.dbo.usp_ЗаполнениеNakladnMail_old_2009
+105. GBD_SQL.dbo.usp_ЗаполнениеNakladnMail_v2
+106. GBD_SQL.dbo.usp_ЗаполнениеtmpКлиентыВВыводимыхЗаказах
+107. GBD_SQL.dbo.usp_ЗаполнениеВыводБухгалтерии_old
+108. GBD_SQL.dbo.usp_ЗаполнениеВыводБухгалтерии_old2
+109. GBD_SQL.dbo.usp_ЗаполнениеВыводБухгалтерии_old3
+110. GBD_SQL.dbo.usp_ЗаполнениеВыводБухгалтерии_v2
+111. GBD_SQL.dbo.usp_ЗаполнениеВыводБухгалтерии_v3
+112. GBD_SQL.dbo.usp_ЗвполнениеtmpКлиентыВВыводимыхЗаказах
+113. GBD_SQL.dbo.usp_ИзменениеДатыПланируемогоПрихода
+114. GBD_SQL.dbo.usp_ОбновитьЗаказыНепришедшиеПослеОтвета_for_user_STOCK
+115. GBD_SQL.dbo.usp_ОбновитьЗаказыНепришедшиеПослеОтвета_for_user_ZABUGOR
+116. GBD_SQL.dbo.usp_Сброс флага Распечатан в накладных
+117. GBD_SQL.dbo.usp_СозданиеНепришедшиеЗаказы
+118. GBD_SQL.dbo.usp_ТестНепришедшиеЗаказы
+119. GBD_SQL.dbo.usp_ЧисткаАвтовводСкладПриОшибкахПрихода1
+120. GBD_SQL.dbo.usp_ЧисткаАвтовводСкладПриОшибкахПрихода2
+121. GBD_SQL.dbo.usp_обновитьСтатистикуПоЗаказамИОтказам
+122. GBD_SQL.dbo.vw_max_data_input
+
+Всего: 122 объектов

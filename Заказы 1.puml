@@ -1,0 +1,949 @@
+@startuml table_relationships
+skinparam linetype ortho
+skinparam entity {
+  BackgroundColor #FEFECE
+  BorderColor #333333
+}
+
+entity "A" as A_0 {
+  NГлавный
+  article
+  producer_id
+  producer_name
+}
+
+entity "Boxes" as Boxes_1 {
+  box
+}
+
+entity "Currencies" as Currencies_2 {
+  1
+  2
+  currency_id
+  ratesofExchange_Update_Id
+  ratesofexchange_update_id
+  ВалютаПрайса
+  №ГБД
+}
+
+entity "Deliveries" as Deliveries_3 {
+  1
+  delivery_id
+  delivery_type
+  doubt_ctrf
+}
+
+entity "Detaillist" as Detaillist_4 {
+  producer_id
+  searchkey
+}
+
+entity "Discounts" as Discounts_5 {
+  DiscountCode
+  pricelist_id
+}
+
+entity "NEDOV" as NEDOV_6 {
+  NГлавный
+  поставщик
+  №ЗаказаПоставщику
+}
+
+entity "OtkazReasonTypes" as OtkazReasonTypes_7 {
+  OtkazReasonTypesID
+}
+
+entity "PPP" as PPP_8 {
+  supplier_id
+}
+
+entity "PeriodsForReport" as PeriodsForReport_9 {
+  --
+}
+
+entity "Prices" as Prices_10 {
+  price_id
+}
+
+entity "Priceslist" as Priceslist_11 {
+  0
+  1
+  DiscountCode
+  delivery_id
+  detail_id
+  price_id
+  pricelist_id
+  use
+}
+
+entity "RatesOfExchange_log" as RatesOfExchange_log_12 {
+  1
+  2
+  RatesOfExchangeUpdateId
+  currency2_id
+  currency_id
+  ratesofExchange_Update_Id
+  ratesofexchange_update_id
+  ratesofexchangeupdateid
+}
+
+entity "Stock" as Stock_13 {
+  detail_id
+  pricelist_id
+}
+
+entity "Supplier" as Supplier_14 {
+  Счетчик
+}
+
+entity "Suppliers_info" as Suppliers_info_15 {
+  supplier_id
+}
+
+entity "TMP_ZAKAZI" as TMP_ZAKAZI_16 {
+  Nглавный
+}
+
+entity "TMP_ДеталиДляДокументов" as TMP_ДеталиДляДокументов_17 {
+  NГлавный
+  code
+  Клиент
+}
+
+entity "TMP_ДеталиДляДокументовПоставщиков" as TMP_ДеталиДляДокументовПоставщиков_18 {
+  code
+}
+
+entity "TMPЗаказыКВыводу" as TMPЗаказыКВыводу_19 {
+  Glav
+}
+
+entity "TempБалансПоКлиентам2" as TempБалансПоКлиентам2_20 {
+  NКлиента
+}
+
+entity "Users" as Users_21 {
+  User_id
+  user_id
+}
+
+entity "VOZVRAT" as VOZVRAT_22 {
+  client_id
+  vozvrat_month
+}
+
+entity "ZakazDopOperations" as ZakazDopOperations_23 {
+  NГлавный
+}
+
+entity "all_users" as all_users_24 {
+  client_id_in_clients
+}
+
+entity "bo" as bo_25 {
+  NКлиента
+}
+
+entity "bu" as bu_26 {
+  Клиент
+}
+
+entity "ccc" as ccc_27 {
+  client_id
+}
+
+entity "cld" as cld_28 {
+  cln
+}
+
+entity "clients" as clients_29 {
+  client_id
+  Клиент
+  дата , 101 ),2
+  №GBD
+}
+
+entity "clients_prim" as clients_prim_30 {
+  client_id
+}
+
+entity "currencies" as currencies_31 {
+  ratesofExchange_Update_Id
+  №ГБД
+}
+
+entity "ddd" as ddd_32 {
+  NГлавный
+}
+
+entity "dealers" as dealers_33 {
+  client_id
+}
+
+entity "deliveries" as deliveries_34 {
+  delivery_id
+}
+
+entity "delivery_id_srok_stat" as delivery_id_srok_stat_35 {
+  delivery_id
+}
+
+entity "dvd" as dvd_36 {
+  NГлавный
+}
+
+entity "invoices" as invoices_37 {
+  article
+  id
+  id_GBD
+}
+
+entity "invoices_list" as invoices_list_38 {
+  article
+  invoice_id
+  nglavn
+}
+
+entity "kk" as kk_39 {
+  NКлиента
+}
+
+entity "movetoarchive" as movetoarchive_40 {
+  NГлавный
+  er2
+}
+
+entity "orderdrop" as orderdrop_41 {
+  NГлавный
+  OtkazReasonTypesID
+}
+
+entity "otgr" as otgr_42 {
+  NГлавный
+}
+
+entity "pereprocenka" as pereprocenka_43 {
+  article
+  producer_name
+}
+
+entity "priceofdetail" as priceofdetail_44 {
+  price_id
+}
+
+entity "prices" as prices_45 {
+  price_id
+}
+
+entity "ratesofexchange" as ratesofexchange_46 {
+  currency2_id
+  currency_id
+}
+
+entity "ratesofexchange_log" as ratesofexchange_log_47 {
+  RatesOfExchangeUpdateId
+  currency2_id
+  currency_id
+}
+
+entity "sklad" as sklad_48 {
+  182
+  186
+  Producer
+}
+
+entity "stat_prihod_prim" as stat_prihod_prim_49 {
+  дата
+  поставщик
+}
+
+entity "suppliers" as suppliers_50 {
+  supplier_id
+}
+
+entity "suppliers_groups" as suppliers_groups_51 {
+  supplier_id
+  supplier_id = @p_Supplier
+}
+
+entity "td" as td_52 {
+  NКлиента
+}
+
+entity "tmp_ОтветПоставщика" as tmp_ОтветПоставщика_53 {
+  1
+  reference
+  поставщик
+}
+
+entity "tmp_Приход" as tmp_Приход_54 {
+  code
+}
+
+entity "tmpЗаказыДляВыводаПоставщику" as tmpЗаказыДляВыводаПоставщику_55 {
+  NГлавный
+  Счетчик
+}
+
+entity "tmpКлиентыВВыводимыхЗаказах" as tmpКлиентыВВыводимыхЗаказах_56 {
+  NКлиента
+}
+
+entity "tmpНовыйПриход" as tmpНовыйПриход_57 {
+  №ГЛАВНЫЙ
+  №Главный
+}
+
+entity "tmpОшибкиАвтовводСклад" as tmpОшибкиАвтовводСклад_58 {
+  [№Главный]);
+  №Главный
+}
+
+entity "tmpПоставщикиВЗаказахКВыводу" as tmpПоставщикиВЗаказахКВыводу_59 {
+  поставщик
+}
+
+entity "tmpПоставщикиСЗаказами" as tmpПоставщикиСЗаказами_60 {
+  Счетчик
+}
+
+entity "tt" as tt_61 {
+  #tmp_nglavn') IS NOT NULL  
+    DROP TABLE #tmp_nglavn
+}
+
+entity "users" as users_62 {
+  user_id
+}
+
+entity "users_info" as users_info_63 {
+  user_id
+}
+
+entity "АвтовводСклад" as АвтовводСклад_64 {
+  №ГЛАВНЫЙ
+  №Главный
+}
+
+entity "Баланс" as Баланс_65 {
+  NКлиента
+}
+
+entity "Бух_Поставщиков" as Бух_Поставщиков_66 {
+  Поставщик
+}
+
+entity "Валюты" as Валюты_67 {
+  1
+  ВалютаДоставки
+  ВалютаДоставки)
+,Валюты AS Валюты_1
+  ВалютаПрайса
+  Клиент
+  Поставщик
+  Счетчик
+  №Клиента
+}
+
+entity "ВесовыеГруппы" as ВесовыеГруппы_68 {
+  --
+}
+
+entity "Возвраты" as Возвраты_69 {
+  code
+}
+
+entity "Возвраты_log" as Возвраты_log_70 {
+  Code
+}
+
+entity "ГруппированныйПриход" as ГруппированныйПриход_71 {
+  NГлавный
+}
+
+entity "Группы Поставщиков2" as Группы_Поставщиков2_72 {
+  ID
+}
+
+entity "ДеталиВДокументах" as ДеталиВДокументах_73 {
+  Code
+  NГлавный
+  code
+  Клиент
+  Поставщик
+  документ
+}
+
+entity "ДеталиВДокументахВУпаковке" as ДеталиВДокументахВУпаковке_74 {
+  NГлавный
+  code
+  kolvocode
+  oid
+  Документ
+  документ
+}
+
+entity "ДеталиДляДокументов" as ДеталиДляДокументов_75 {
+  №Главный
+}
+
+entity "Документы" as Документы_76 {
+  delivery_id
+  идент_документа
+}
+
+entity "ДокументыВУпаковке" as ДокументыВУпаковке_77 {
+  идент_документа
+}
+
+entity "ДокументыВупаковке" as ДокументыВупаковке_78 {
+  Клиент
+  идент_документа
+}
+
+entity "Заказы" as Заказы_79 {
+  0
+  1
+  2
+  NГлавный
+  NГлавный
+
+    OPEN curarchive
+
+    FETCH NEXT FROM curarchive
+    INTO  @NГлавный, @archive
+    WHILE ((@@FETCH_STATUS = 0
+  NКлиента
+  Nглавный
+  RatesOfExchangeUpdateId
+  RatesOfExchange_Update_Id
+  currency2_id
+  currency_id
+  ratesofExchange_Update_Id
+  ratesofexchange_update_id
+  ratesofexchangeupdateid
+  user_id
+  ВалютаДоставки
+  ВалютаПрайса
+  ДатаЗаказаПоставщику
+  Каталог-прайс
+  Клиент
+  Подстановка
+  Поставщик
+  Счетчик
+  подстановка
+  поставщик
+  №Главный
+  №ЗаказаПоставщику
+  №Клиента
+}
+
+entity "Заказы_log" as Заказы_log_80 {
+  NГлавный
+  Каталог-прайс
+}
+
+entity "ИсторияПрихода" as ИсторияПрихода_81 {
+  NГлавный
+  code
+  summ_date
+  supplier
+  состояние
+}
+
+entity "Каталоги-Прайсы" as Каталоги_Прайсы_82 {
+  NГлавный
+  group_id
+  Каталог-прайс
+  Подстановка
+  Поставщик
+  Счетчик
+  ЧтоВыводитсяДляПоставщиков
+}
+
+entity "Каталоги-прайсы" as Каталоги_прайсы_83 {
+  Каталог-прайс
+  Поставщик
+  подстановка
+  счетчик
+}
+
+entity "Клиенты" as Клиенты_84 {
+  NКлиента
+  client_manager_id
+  Клиент
+  Поставщик
+  идент_документа
+  №Клиента
+}
+
+entity "НепришедшиеЗаказы" as НепришедшиеЗаказы_85 {
+  NГлавный
+}
+
+entity "Операции" as Операции_86 {
+  NКлиента
+}
+
+entity "Отгрузки" as Отгрузки_87 {
+  id
+  kolvocode
+}
+
+entity "ОтказыПоПочте" as ОтказыПоПочте_88 {
+  NГлавный
+}
+
+entity "Отправки_расписание" as Отправки_расписание_89 {
+  NКлиента
+}
+
+entity "ПоследниеДокументыПоКлиентам" as ПоследниеДокументыПоКлиентам_90 {
+  NКлиента
+  №Клиента
+}
+
+entity "Поставщики" as Поставщики_91 {
+  ID
+  courier_id
+  manager_id
+  supplier
+  supplier_id
+  Группа
+  Подстановка
+  Поставщик
+  Счетчик
+  счетчик
+}
+
+entity "ПоставщикиВГруппахВывода" as ПоставщикиВГруппахВывода_92 {
+  поставщик
+}
+
+entity "Приход" as Приход_93 {
+  BOX
+  NГлавный
+  box
+  code
+  Клиент
+  состояние
+  №GBD
+}
+
+entity "Приход_from_sklad" as Приход_from_sklad_94 {
+  code
+}
+
+entity "СостоянияПрихода" as СостоянияПрихода_95 {
+  ид
+}
+
+entity "бух" as бух_96 {
+  Клиент
+}
+
+entity "возвраты" as возвраты_97 {
+  NКлиента
+}
+
+entity "возвраты_log" as возвраты_log_98 {
+  NКлиента
+}
+
+entity "документы" as документы_99 {
+  идент_документа
+}
+
+entity "заказы" as заказы_100 {
+  1
+  2
+  NГлавный
+  RatesOfExchangeUpdateId
+  RatesOfExchange_Update_Id
+  currency2_id
+  currency_id
+  ВалютаДоставки
+  ВалютаКлиента
+  ВалютаПрайса
+  Каталог-прайс
+  Клиент
+  ТипЗаказа
+}
+
+entity "каталоги-прайсы" as каталоги_прайсы_101 {
+  Подстановка
+}
+
+entity "курьеры" as курьеры_102 {
+  id
+}
+
+entity "отправки" as отправки_103 {
+  NКлиента
+}
+
+entity "отправки_внеплановые" as отправки_внеплановые_104 {
+  NКлиента
+}
+
+entity "переменные" as переменные_105 {
+  значение
+}
+
+entity "GBD_SQl.dbo.Users" as Users_106 {
+  user_id
+}
+
+entity "GBD_SQl.dbo.Каталоги-Прайсы" as Каталоги_Прайсы_107 {
+  Каталог-прайс
+  Поставщик
+}
+
+entity "INVOICES.dbo.invoices" as invoices_108 {
+  id_GBD
+}
+
+entity "MAIN.dbo.Clients" as Clients_109 {
+  №GBD
+}
+
+entity "MAIN.dbo.Currencies" as Currencies_110 {
+  2
+  currency_id
+  ratesofExchange_Update_Id
+  ВалютаПрайса
+}
+
+entity "MAIN.dbo.Deliveries" as Deliveries_111 {
+  delivery_id
+}
+
+entity "MAIN.dbo.Prices" as Prices_112 {
+  price_id
+}
+
+entity "MAIN.dbo.Priceslist" as Priceslist_113 {
+  delivery_id
+  price_id
+  pricelist_id
+}
+
+entity "MAIN.dbo.Suppliers_info" as Suppliers_info_114 {
+  supplier_id
+}
+
+entity "invoices.dbo.invoices_list" as invoices_list_115 {
+  NГлавный
+}
+
+entity "main.dbo.Currencies" as Currencies_116 {
+  1
+  2
+  currency_id
+  ratesofexchange_update_id
+  №ГБД
+}
+
+entity "main.dbo.RatesOfExchange_log" as RatesOfExchange_log_117 {
+  1
+  2
+  RatesOfExchangeUpdateId
+  currency2_id
+  currency_id
+  ratesofexchange_update_id
+  ratesofexchangeupdateid
+}
+
+entity "main.dbo.Suppliers_info" as Suppliers_info_118 {
+  supplier_id
+}
+
+entity "main.dbo.clients" as clients_119 {
+  client_id
+}
+
+entity "main.dbo.currencies" as currencies_120 {
+  1
+  currency_id
+  ratesofExchange_Update_Id
+  №ГБД
+}
+
+entity "main.dbo.ratesofexchange" as ratesofexchange_121 {
+  currency2_id
+  currency_id
+}
+
+entity "main.dbo.suppliers" as suppliers_122 {
+  supplier_id
+}
+
+entity "main.dbo.suppliers_groups" as suppliers_groups_123 {
+  supplier_id
+}
+
+entity "main.dbo.переменные" as переменные_124 {
+  значение
+}
+
+entity "site.dbo.users_info" as users_info_125 {
+  user_id
+}
+
+Заказы_79 }o--|| Валюты_67 : Подстановка = Поставщик
+Заказы_79 }o--|| RatesOfExchange_log_12 : ratesofExchange_Update_Id = RatesOfExchangeUpdateId
+Заказы_79 }o--|| tmpЗаказыДляВыводаПоставщику_55 : NГлавный = NГлавный
+Заказы_79 }o--|| Каталоги_Прайсы_82 : Каталог-прайс = Подстановка
+Заказы_79 ||--o{ invoices_list_38 : NГлавный = nglavn
+Заказы_79 }o--|| Currencies_2 : ВалютаПрайса = №ГБД
+Заказы_79 }o--|| RatesOfExchange_log_117 : ratesofExchange_Update_Id = RatesOfExchangeUpdateId
+Заказы_79 }o--|| Currencies_116 : ВалютаПрайса = №ГБД
+Заказы_79 ||--o{ RatesOfExchange_log_12 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 1\ncurrency2_id = 2
+Заказы_79 }o--|| ДеталиВДокументах_73 : NГлавный = NГлавный
+Заказы_79 }o--|| Заказы_79 : Подстановка = Поставщик
+Заказы_79 }o--|| TempБалансПоКлиентам2_20 : Клиент = NКлиента
+Заказы_79 }o--|| Каталоги_Прайсы_107 : Подстановка = Каталог-прайс
+Заказы_79 }o--|| Поставщики_91 : Каталог-прайс = Подстановка
+Заказы_79 }o--|| Каталоги_прайсы_83 : подстановка = Каталог-прайс
+Заказы_79 ||--o{ NEDOV_6 : NГлавный = NГлавный
+Заказы_79 }o--|| NEDOV_6 : №ЗаказаПоставщику = №ЗаказаПоставщику\nпоставщик = поставщик
+Заказы_79 }o--|| orderdrop_41 : NГлавный = NГлавный
+Заказы_79 ||--o{ orderdrop_41 : NГлавный = NГлавный
+Заказы_79 }o--|| Приход_93 : NГлавный = NГлавный
+Заказы_79 }o--|| currencies_31 : ВалютаПрайса = №ГБД
+Заказы_79 ||--o{ otgr_42 : NГлавный = NГлавный
+Заказы_79 }o--|| tt_61 : NГлавный = #tmp_nglavn') IS NOT NULL DROP TABLE #tmp_nglavn
+Заказы_79 }o--|| ДеталиДляДокументов_75 : №Главный = №Главный
+Заказы_79 }o--|| currencies_120 : ВалютаДоставки = №ГБД
+Заказы_79 }o--|| АвтовводСклад_64 : №Главный = №Главный
+Заказы_79 }o--|| tmp_ОтветПоставщика_53 : NГлавный = reference
+Заказы_79 }o--|| ДеталиВДокументахВУпаковке_74 : NГлавный = NГлавный
+Заказы_79 }o--|| Клиенты_84 : NКлиента = Клиент
+Заказы_79 ||--o{ Заказы_79 : NГлавный = NГлавный
+Заказы_79 }o--|| ГруппированныйПриход_71 : NГлавный = NГлавный
+Заказы_79 }o--|| ИсторияПрихода_81 : NГлавный = NГлавный
+Заказы_79 }o--|| Priceslist_11 : Каталог-прайс = pricelist_id
+Заказы_79 }o--|| clients_29 : Клиент = №GBD
+Валюты_67 }o--|| Заказы_79 : Счетчик = Поставщик
+TempБалансПоКлиентам2_20 }o--|| Заказы_79 : NКлиента = NКлиента\nNКлиента = Поставщик
+Клиенты_84 }o--|| Заказы_79 : NКлиента = Клиент
+PeriodsForReport_9 }o--|| Заказы_79 : (ДатаВнесения >= datebegin AND ДатаВнесения < dateend )
+dvd_36 ||--o{ Заказы_79 : NГлавный = NГлавный
+ddd_32 ||--o{ Заказы_79 : NГлавный = NГлавный
+movetoarchive_40 }o--|| Заказы_79 : NГлавный = NГлавный
+Каталоги_Прайсы_82 }o--|| Заказы_79 : Подстановка = Каталог-прайс
+RatesOfExchange_log_117 ||--o{ Заказы_79 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 1\ncurrency2_id = 2
+ДеталиВДокументах_73 ||--o{ Заказы_79 : NГлавный = NГлавный
+RatesOfExchange_log_117 }o--|| Заказы_79 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 1\ncurrency2_id = 2
+TMP_ДеталиДляДокументов_17 }o--|| Заказы_79 : NГлавный = NГлавный
+ZakazDopOperations_23 }o--|| Заказы_79 : NГлавный = NГлавный
+Priceslist_11 }o--|| Заказы_79 : pricelist_id = Каталог-прайс
+tmpЗаказыДляВыводаПоставщику_55 }o--|| Заказы_79 : NГлавный = NГлавный
+Каталоги_прайсы_83 }o--|| Заказы_79 : подстановка = Каталог-прайс
+tmp_ОтветПоставщика_53 }o--|| Заказы_79 : reference = №Главный
+каталоги_прайсы_101 }o--|| Заказы_79 : Подстановка = Каталог-прайс
+orderdrop_41 }o--|| Заказы_79 : NГлавный = NГлавный
+Клиенты_84 ||--o{ Заказы_79 : NКлиента = Клиент
+users_info_63 ||--o{ Заказы_79 : user_id = user_id
+Поставщики_91 }o--|| Заказы_79 : Счетчик = Поставщик
+TMP_ZAKAZI_16 }o--|| Заказы_79 : Nглавный = Nглавный
+Priceslist_113 }o--|| Заказы_79 : pricelist_id = Каталог-прайс
+ДеталиДляДокументов_75 }o--|| Заказы_79 : №Главный = №Главный
+АвтовводСклад_64 }o--|| Заказы_79 : №Главный = №Главный
+A_0 ||--o{ Заказы_79 : NГлавный = NГлавный
+users_info_125 ||--o{ Заказы_79 : user_id = user_id
+TMPЗаказыКВыводу_19 }o--|| Заказы_79 : Glav = NГлавный
+invoices_list_38 ||--o{ Заказы_79 : nglavn = NГлавный
+Currencies_2 ||--o{ Заказы_79 : №ГБД = ВалютаПрайса
+ДеталиВДокументах_73 }o--o{ Заказы_79 : NГлавный = NГлавный
+Currencies_2 }o--|| Заказы_79 : №ГБД = ВалютаПрайса
+Приход_93 }o--|| Заказы_79 : NГлавный = NГлавный
+ИсторияПрихода_81 }o--|| Заказы_79 : NГлавный = NГлавный
+ДеталиВДокументах_73 }o--|| Заказы_79 : NГлавный = NГлавный
+АвтовводСклад_64 ||--o{ Заказы_79 : №Главный = №Главный
+Заказы_log_80 ||--o{ Заказы_79 : NГлавный = NГлавный
+currencies_31 }o--|| Заказы_79 : №ГБД = ВалютаПрайса
+ratesofexchange_log_47 }o--|| Заказы_79 : RatesOfExchangeUpdateId = RatesOfExchange_Update_Id\ncurrency_id = 1\ncurrency2_id = currency_id
+ДеталиВДокументахВУпаковке_74 }o--|| Заказы_79 : NГлавный = NГлавный
+Валюты_67 }o--|| заказы_100 : Счетчик = ВалютаДоставки
+Валюты_67 }o--|| Валюты_67
+заказы_100 }o--|| Валюты_67 : ВалютаПрайса = Счетчик
+RatesOfExchange_log_12 }o--|| Currencies_2 : ratesofexchangeupdateid = ratesofexchange_update_id\ncurrency_id = 1\ncurrency2_id = currency_id
+RatesOfExchange_log_12 }o--|| RatesOfExchange_log_117 : ratesofexchangeupdateid = ratesofexchange_update_id\ncurrency_id = 1\ncurrency2_id = 2
+RatesOfExchange_log_12 }o--|| переменные_105 : ratesofexchangeupdateid = значение
+RatesOfExchange_log_12 }o--o{ Currencies_2 : currency2_id = ratesofexchange_update_id
+RatesOfExchange_log_12 }o--|| заказы_100 : RatesOfExchangeUpdateId = RatesOfExchange_Update_Id\ncurrency_id = 1\ncurrency2_id = 2
+RatesOfExchange_log_12 }o--o{ currencies_31 : currency2_id = ratesofExchange_Update_Id
+RatesOfExchange_log_12 ||--o{ Currencies_2 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 2\ncurrency2_id = currency_id
+заказы_100 ||--o{ RatesOfExchange_log_12 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 2\ncurrency2_id = currency_id
+заказы_100 }o--|| RatesOfExchange_log_12 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 2\ncurrency2_id = currency_id
+Каталоги_Прайсы_82 }o--|| Поставщики_91 : Поставщик = Счетчик
+Каталоги_Прайсы_82 }o--|| заказы_100 : Подстановка = Каталог-прайс
+Каталоги_Прайсы_82 }o--|| sklad_48 : ЧтоВыводитсяДляПоставщиков = Producer\nПоставщик = 186
+Каталоги_Прайсы_82 }o--o{ suppliers_groups_51 : group_id = supplier_id = @p_Supplier
+Каталоги_Прайсы_82 }o--|| Каталоги_Прайсы_82 : Счетчик = Поставщик
+Каталоги_Прайсы_82 ||--o{ Заказы_log_80 : Подстановка = Каталог-прайс
+Поставщики_91 }o--|| Каталоги_Прайсы_82 : Счетчик = Поставщик
+заказы_100 }o--|| Каталоги_Прайсы_82 : Каталог-прайс = Подстановка
+Поставщики_91 }o--o{ Каталоги_Прайсы_82 : Счетчик = Поставщик
+Suppliers_info_15 }o--|| Каталоги_Прайсы_82 : supplier_id = Поставщик
+Поставщики_91 ||--o{ Каталоги_Прайсы_82 : Счетчик = Поставщик
+НепришедшиеЗаказы_85 }o--|| Каталоги_Прайсы_82 : NГлавный = NГлавный
+invoices_list_38 ||--o{ invoices_37 : invoice_id = id\narticle = article
+invoices_list_38 }o--|| invoices_37 : invoice_id = id
+invoices_list_38 ||--o{ ДеталиВДокументах_73 : nglavn = NГлавный
+invoices_list_38 ||--o{ invoices_list_115 : nglavn = NГлавный
+invoices_37 ||--o{ invoices_list_38 : id = invoice_id
+заказы_100 ||--o{ invoices_list_38 : NГлавный = nglavn
+заказы_100 }o--|| invoices_list_38 : NГлавный = nglavn
+Currencies_2 }o--|| Currencies_116 : ВалютаПрайса = №ГБД
+Currencies_2 }o--|| заказы_100 : №ГБД = ВалютаПрайса
+Currencies_2 ||--o{ Currencies_110 : №ГБД = ВалютаПрайса
+Currencies_2 ||--o{ заказы_100 : №ГБД = ВалютаПрайса
+Currencies_2 }o--|| Currencies_110 : №ГБД = ВалютаПрайса
+ratesofexchange_46 }o--|| Currencies_2 : currency2_id = 2\ncurrency_id = currency_id
+RatesOfExchange_log_117 }o--|| переменные_124 : ratesofexchangeupdateid = значение
+RatesOfExchange_log_117 }o--|| Currencies_116 : ratesofexchangeupdateid = ratesofexchange_update_id\ncurrency_id = 1\ncurrency2_id = currency_id
+RatesOfExchange_log_117 ||--o{ currencies_120 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 1\ncurrency2_id = currency_id
+RatesOfExchange_log_117 ||--o{ Currencies_110 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 2\ncurrency2_id = currency_id
+RatesOfExchange_log_117 }o--|| Currencies_110 : RatesOfExchangeUpdateId = ratesofExchange_Update_Id\ncurrency_id = 2\ncurrency2_id = currency_id
+Currencies_116 }o--|| заказы_100 : №ГБД = ВалютаПрайса
+ratesofexchange_121 }o--|| Currencies_116 : currency2_id = 2\ncurrency_id = currency_id
+ДеталиВДокументах_73 ||--o{ ДеталиВДокументах_73 : Code = code
+ДеталиВДокументах_73 ||--o{ Suppliers_info_15 : Поставщик = supplier_id
+ДеталиВДокументах_73 }o--|| TMP_ДеталиДляДокументов_17 : code = code
+ДеталиВДокументах_73 }o--|| Клиенты_84 : Клиент = NКлиента
+Документы_76 }o--|| ДеталиВДокументах_73 : идент_документа = документ
+заказы_100 }o--|| ДеталиВДокументах_73 : NГлавный = NГлавный
+Документы_76 ||--o{ ДеталиВДокументах_73 : идент_документа = документ
+TMP_ДеталиДляДокументовПоставщиков_18 }o--|| ДеталиВДокументах_73 : code = code
+Возвраты_log_70 ||--o{ ДеталиВДокументах_73 : Code = code
+документы_99 }o--|| ДеталиВДокументах_73 : идент_документа = документ
+Клиенты_84 }o--|| TempБалансПоКлиентам2_20 : NКлиента = NКлиента
+Поставщики_91 }o--|| Поставщики_91 : ID = Группа
+Поставщики_91 }o--|| suppliers_50 : Счетчик = supplier_id
+Поставщики_91 }o--|| Группы_Поставщиков2_72 : Группа = ID
+Поставщики_91 }o--|| Каталоги_Прайсы_107 : Счетчик = Поставщик
+Поставщики_91 }o--|| tmpПоставщикиВЗаказахКВыводу_59 : счетчик = поставщик
+Поставщики_91 }o--|| Users_21 : manager_id = User_id
+Поставщики_91 }o--|| Каталоги_прайсы_83 : счетчик = Поставщик
+Поставщики_91 }o--|| suppliers_122 : Счетчик = supplier_id
+Поставщики_91 }o--|| Клиенты_84 : Счетчик = Поставщик
+Поставщики_91 }o--|| Suppliers_info_118 : Счетчик = supplier_id
+Поставщики_91 }o--|| Suppliers_info_15 : Счетчик = supplier_id
+Поставщики_91 }o--|| invoices_108 : Счетчик = id_GBD
+Поставщики_91 }o--|| invoices_37 : Счетчик = id_GBD
+Поставщики_91 }o--|| Бух_Поставщиков_66 : Счетчик = Поставщик
+курьеры_102 ||--o{ Поставщики_91 : id = courier_id
+tmp_ОтветПоставщика_53 }o--|| Поставщики_91 : поставщик = Счетчик
+tmpПоставщикиСЗаказами_60 }o--|| Поставщики_91 : Счетчик = Счетчик
+Users_106 ||--o{ Поставщики_91 : user_id = manager_id
+Users_21 ||--o{ Поставщики_91 : user_id = manager_id
+ПоставщикиВГруппахВывода_92 }o--|| Поставщики_91 : поставщик = счетчик
+Каталоги_прайсы_83 }o--|| Поставщики_91 : счетчик = Поставщик
+Supplier_14 }o--|| Поставщики_91 : Счетчик = Счетчик
+Users_21 }o--|| Поставщики_91 : User_id = manager_id
+Suppliers_info_15 }o--|| Поставщики_91 : supplier_id = Счетчик
+PPP_8 }o--|| Поставщики_91 : supplier_id = Счетчик
+PPP_8 ||--o{ Поставщики_91 : supplier_id = Счетчик
+invoices_37 ||--o{ Поставщики_91 : id_GBD = Счетчик
+Suppliers_info_114 }o--|| Поставщики_91 : supplier_id = Счетчик
+suppliers_groups_123 ||--o{ Поставщики_91 : supplier_id = Счетчик
+suppliers_groups_51 ||--o{ Поставщики_91 : supplier_id = Счетчик
+suppliers_groups_51 }o--|| Поставщики_91 : supplier_id = Поставщик
+users_62 }o--|| Поставщики_91 : user_id = manager_id
+orderdrop_41 ||--o{ заказы_100 : NГлавный = NГлавный
+OtkazReasonTypes_7 ||--o{ orderdrop_41 : OtkazReasonTypesID = OtkazReasonTypesID
+OtkazReasonTypes_7 }o--|| orderdrop_41 : OtkazReasonTypesID = OtkazReasonTypesID
+Приход_93 }o--|| tmp_Приход_54 : code = code
+Приход_93 ||--o{ tmp_Приход_54 : code = code
+Приход_93 ||--o{ Приход_93 : code = code
+Приход_93 }o--|| Приход_from_sklad_94 : code = code
+Приход_93 }o--|| Приход_93 : code = code
+Приход_93 }o--|| Boxes_1 : box = box
+Приход_93 }o--|| ДеталиВДокументахВУпаковке_74 : code = code
+Приход_93 ||--o{ ИсторияПрихода_81 : code = code\nсостояние = состояние
+Boxes_1 }o--|| Приход_93 : box = BOX
+Клиенты_84 }o--|| Приход_93 : NКлиента = Клиент
+Клиенты_84 ||--o{ Приход_93 : NКлиента = Клиент
+cld_28 ||--o{ Приход_93 : cln = Клиент
+Приход_from_sklad_94 ||--o{ Приход_93 : code = code
+clients_29 ||--o{ Приход_93 : Клиент = №GBD
+ОтказыПоПочте_88 ||--o{ tt_61 : NГлавный = #tmp_nglavn') IS NOT NULL DROP TABLE #tmp_nglavn
+АвтовводСклад_64 ||--o{ tmpНовыйПриход_57 : №ГЛАВНЫЙ = №ГЛАВНЫЙ
+АвтовводСклад_64 ||--o{ АвтовводСклад_64 : №ГЛАВНЫЙ = №ГЛАВНЫЙ
+АвтовводСклад_64 }o--|| tmpНовыйПриход_57 : №Главный = №Главный
+АвтовводСклад_64 }o--o{ ВесовыеГруппы_68 : Вес)<=wmax
+АвтовводСклад_64 }o--|| tmpОшибкиАвтовводСклад_58 : №Главный = №Главный
+tmp_ОтветПоставщика_53 }o--|| заказы_100 : reference = NГлавный
+заказы_100 }o--o{ tmp_ОтветПоставщика_53 : NГлавный = reference
+заказы_100 ||--o{ tmp_ОтветПоставщика_53 : NГлавный = reference\nТипЗаказа = 1
+заказы_100 }o--|| tmp_ОтветПоставщика_53 : NГлавный = reference
+ДеталиВДокументахВУпаковке_74 }o--|| ДокументыВупаковке_78 : документ = идент_документа
+ДеталиВДокументахВУпаковке_74 }o--|| ДеталиВДокументахВУпаковке_74 : code = code
+заказы_100 }o--|| ДеталиВДокументахВУпаковке_74 : NГлавный = NГлавный
+ДокументыВУпаковке_77 }o--|| ДеталиВДокументахВУпаковке_74 : идент_документа = Документ
+Отгрузки_87 }o--|| ДеталиВДокументахВУпаковке_74 : id = oid
+Отгрузки_87 }o--o{ ДеталиВДокументахВУпаковке_74 : kolvocode = kolvocode
+Возвраты_69 ||--o{ ДеталиВДокументахВУпаковке_74 : code = code
+Клиенты_84 }o--|| clients_29 : NКлиента = №GBD
+Клиенты_84 }o--|| бух_96 : NКлиента = Клиент
+Клиенты_84 ||--o{ Users_21 : client_manager_id = User_id
+Клиенты_84 }o--|| заказы_100 : NКлиента = Клиент
+Клиенты_84 }o--|| tmpКлиентыВВыводимыхЗаказах_56 : NКлиента = NКлиента
+Клиенты_84 }o--|| ПоследниеДокументыПоКлиентам_90 : Клиент = №Клиента
+Клиенты_84 }o--|| Баланс_65 : NКлиента = NКлиента
+Клиенты_84 }o--o{ clients_29 : NКлиента in ( select NКлиента as o_nklienta from отправки o with(nolock) INNER JOIN clients cl with(nolock) ON NКлиента=№GBD INNER JOIN Баланс bal with(nolock) ON NКлиента=№GBD INNER JOIN Клиенты k with(nolock) ON NКлиента=№GBD LEFT JOIN SendType st with(nolock) ON id=sendtype_id LEFT JOIN Курьеры kur with(nolock) ON id=courier_id WHERE ( ( (@client_id>0
+Клиенты_84 }o--|| Clients_109 : NКлиента = №GBD
+Клиенты_84 }o--|| bu_26 : NКлиента = Клиент
+Клиенты_84 }o--|| Клиенты_84 : NКлиента = Клиент
+ДокументыВупаковке_78 }o--|| Клиенты_84 : Клиент = NКлиента
+TMP_ДеталиДляДокументов_17 }o--|| Клиенты_84 : Клиент = NКлиента
+бух_96 ||--o{ Клиенты_84 : Клиент = NКлиента
+bo_25 }o--|| Клиенты_84 : NКлиента = NКлиента
+td_52 ||--o{ Клиенты_84 : NКлиента = NКлиента
+kk_39 }o--|| Клиенты_84 : NКлиента = NКлиента
+Users_21 }o--|| Клиенты_84 : User_id = client_manager_id
+stat_prihod_prim_49 ||--o{ ИсторияПрихода_81 : поставщик = supplier\nдата = summ_date
+СостоянияПрихода_95 }o--|| ИсторияПрихода_81 : ид = состояние
+Priceslist_11 }o--|| Deliveries_111 : delivery_id = delivery_id
+Priceslist_11 }o--|| Deliveries_3 : delivery_id = delivery_id\nuse = 1
+Priceslist_11 }o--|| Stock_13 : pricelist_id = pricelist_id\ndetail_id = detail_id
+Priceslist_11 ||--o{ Deliveries_3 : delivery_id = delivery_id\nuse = 1
+Priceslist_11 ||--o{ Stock_13 : pricelist_id = pricelist_id\ndetail_id = detail_id
+Priceslist_11 }o--|| prices_45 : price_id = price_id
+Priceslist_11 }o--|| priceofdetail_44 : price_id = price_id
+Priceslist_11 }o--|| Priceslist_113 : delivery_id = delivery_id
+Priceslist_11 }o--|| deliveries_34 : delivery_id = delivery_id
+Deliveries_3 }o--|| Priceslist_11 : delivery_id = delivery_id
+Discounts_5 }o--|| Priceslist_11 : pricelist_id = pricelist_id\nDiscountCode = DiscountCode
+prices_45 }o--|| Priceslist_11 : price_id = price_id
+Документы_76 }o--|| Priceslist_11 : delivery_id = delivery_id
+Prices_10 }o--|| Priceslist_11 : price_id = price_id
+clients_29 }o--|| dealers_33 : client_id = client_id
+clients_29 }o--|| all_users_24 : client_id = client_id_in_clients
+clients_29 }o--|| Баланс_65 : №GBD = NКлиента
+clients_29 }o--|| clients_119 : client_id = client_id
+clients_29 }o--|| ccc_27 : client_id = client_id
+dealers_33 ||--o{ clients_29 : client_id = client_id
+clients_prim_30 }o--o{ clients_29 : client_id = client_id
+отправки_103 }o--|| clients_29 : NКлиента = №GBD
+Баланс_65 }o--|| clients_29 : NКлиента = №GBD
+Операции_86 }o--|| clients_29 : NКлиента = №GBD
+Отправки_расписание_89 }o--|| clients_29 : NКлиента = №GBD
+отправки_внеплановые_104 }o--|| clients_29 : NКлиента = №GBD
+возвраты_97 }o--|| clients_29 : NКлиента = №GBD
+возвраты_97 ||--o{ clients_29 : NКлиента = №GBD
+возвраты_log_98 }o--|| clients_29 : NКлиента = №GBD
+VOZVRAT_22 ||--o{ clients_29 : client_id = client_id\nvozvrat_month = дата , 101 ),2
+TMPЗаказыКВыводу_19 }o--|| ZakazDopOperations_23 : Glav = NГлавный
+users_info_63 ||--o{ users_info_125 : user_id = user_id
+Prices_10 }o--|| Priceslist_113 : price_id = price_id
+Deliveries_111 }o--|| Priceslist_113 : delivery_id = delivery_id
+Prices_112 }o--|| Priceslist_113 : price_id = price_id
+delivery_id_srok_stat_35 }o--|| Priceslist_113 : delivery_id = delivery_id
+Detaillist_4 }o--|| A_0 : searchkey = producer_id\nproducer_id = producer_id
+pereprocenka_43 }o--|| A_0 : article = article\nproducer_name = producer_name
+stat_prihod_prim_49 }o--o{ A_0 : closed<>0)) as itog_error, isnull(summa_vozvrat_bn,0),isnull(summa_vozvrat_n,0) FROM ( select @p_unique_id as p_unique_id, Поставщик, summ_date, isnull(summa,0) as summa, summa_for_clients, (select summa from #bpt b where summ_date=summ_date
+
+@enduml

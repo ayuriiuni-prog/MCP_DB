@@ -1,0 +1,1 @@
+.venv311\Scripts\activate
